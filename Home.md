@@ -1,5 +1,3 @@
-ADJGDJAGDAjhgdjgajd'
-kgdakgf
+# installed the github and created the account
 
-dhfasfdhas
 
