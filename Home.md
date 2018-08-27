@@ -10,6 +10,7 @@ https://github.com/tarunteja04/web-programming/blob/master/documentation/task%20
 ### completed the task 2 and the screenshot is presented here
 https://github.com/tarunteja04/web-programming/blob/master/documentation/google%20task.PNG
 # Edited the reference tic-tac-toe code and removed the borders
+## completed the task 3 and the screenshot is presented here
 https://github.com/tarunteja04/web-programming/blob/master/documentation/tic%20tac%20toe.PNG
     
  
