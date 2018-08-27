@@ -9,6 +9,8 @@ https://github.com/tarunteja04/web-programming/blob/master/documentation/task%20
 ## By using the div i also added the recent tabs in the task 2
 ### completed the task 2 and the screenshot is presented here
 https://github.com/tarunteja04/web-programming/blob/master/documentation/google%20task.PNG
+# Edited the reference tic-tac-toe code and removed the borders
+    
  
 
 
