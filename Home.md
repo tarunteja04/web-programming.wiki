@@ -2,7 +2,13 @@
 https://github.com/tarunteja04/web-programming/blob/master/documentation/github%20login.png
 # Created a new file in webstorms of name index.html
 ## Used many html tags and also added the screenshot of github account creation and completed the first project.
+### the screenshot of task 1 is below
 https://github.com/tarunteja04/web-programming/blob/master/documentation/task%201.PNG
+# Downloaded the source and ran the starter code with the webstorm
+## Deleted the sign in button and added the bell icon and added my photo too
+## By using the div i also added the recent tabs in the task 2
+### completed the task 2 and the screenshot is presented here
+ 
 
 
  
