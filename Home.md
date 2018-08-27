@@ -1,7 +1,10 @@
-# installed the github and created the account
+# Installed the github and webstorm desktop apps and created the account
+https://github.com/tarunteja04/web-programming/blob/master/documentation/github%20login.png
+# created the new repository and did the first project
+# created a new file of name index.html and used many html tags and completed the first project
 
 
-## installed the webstorms and wrote the html document
+
 
 # downloaded the source code and ran the starter code given in the in-class folder
 ## deleted the sign in bar and added the bell icon and photo icon
