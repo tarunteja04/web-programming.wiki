@@ -4,13 +4,6 @@ https://github.com/tarunteja04/web-programming/blob/master/documentation/github%
 https://github.com/tarunteja04/web-programming/blob/master/documentation/task%201.PNG
 
 
-
-
-
-# downloaded the source code and ran the starter code given in the in-class folder
-## deleted the sign in bar and added the bell icon and photo icon
-https://github.com/tarunteja04/web-programming/blob/master/source%20folder/new.PNG
-
  
 
 
