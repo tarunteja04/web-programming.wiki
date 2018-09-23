@@ -12,4 +12,4 @@
 # DESIGNED THE TRANSLATOR APPLICATION
 ## Wrote the html and the javascript codes for the translator app
 ## Created the account in the yandex and get the key
-###  
+### ![]https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/yandex.PNG
