@@ -2,7 +2,7 @@
 # DESIGNED THE RESTAURANTS FOR U APPLICATION
 ## Created the account in the four square website and get my client id and client secret and added in the javascript file
 ### ![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/Four%20Square%20Account.PNG)
-### wrote the code for adding the venue list
+## wrote the code for adding the venue list
 ### JSON body for the restaurants for u
 ### ![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/json%20for%20rfu.PNG)
 ### Output of the restaurants for u is presented below
