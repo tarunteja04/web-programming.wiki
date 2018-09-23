@@ -1,9 +1,9 @@
 # TASK 1
 # DESIGNED THE RESTAURANTS FOR U APPLICATION
 ## Created the account in the four square website and get my client id and client secret and added in the javascript file
-### Sent a HTTP request to API and received the result in jquery format
 ### ![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/Four%20Square%20Account.PNG)
 ## wrote the code for adding the venue list
+### 
 ### JSON body for the restaurants for u
 ### ![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/json%20for%20rfu.PNG)
 ### Output of the restaurants for u is presented below
@@ -14,5 +14,5 @@
 ## Created the account in the yandex and get the key
 ### ![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/yandex.PNG)
 ### json body for the application
-### 
+###![](https://github.com/tarunteja04/web-programming/blob/master/ICP5/DOCUMENTATION/json%20body.PNG)
 
