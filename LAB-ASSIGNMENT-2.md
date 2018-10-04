@@ -22,5 +22,8 @@
 
 # TASK 2
 # CREATED AN APPLICATION WHICH WILL SHOWS THE DESIRED VIDEOS BASED ON THE KEYWORDS BY USING THE YOUTUBE API
-## We have created an API key in the Google API and services
+## We had created an API key in the Google API and services and used to retrieve the data
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%202/documentaion/api%20key.JPG)
+## The homepage for our video search application is shown below
+
 
