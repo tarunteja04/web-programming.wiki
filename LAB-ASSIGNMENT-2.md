@@ -18,4 +18,4 @@
 ### If any of row or column or diagonal contains the same values it will make that a winner and make sure that game will end.
 ### If we click on reset the game will continue again.
 ## The outputs are presented here 
-
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%202/documentaion/o%20won.JPG)
