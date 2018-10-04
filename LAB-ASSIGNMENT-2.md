@@ -1,8 +1,8 @@
 # TASK 1
 # DEVELOPED A TIC-TAC-TOE GAME WITH ANGULAR JS
-##Angular js is a client-side javascript framework. This is a user-friendly framework.
-##Angular js having such a unique feature like Two-way binding.
-##Two-way binding means if there is the change in HTML it will reflect in the controller if there is the change in the controller it will reflect in HTML.
+## Angular js is a client-side javascript framework. This is a user-friendly framework.
+## Angular js having such a unique feature like Two-way binding.
+## Two-way binding means if there is the change in HTML it will reflect in the controller if there is the change in the controller it will reflect in HTML.
 
 ## In this program, we are using some angular directives like.
 ### Ng-app: to start any angular js code we need ng-app. This is the starting point of angular in html.
