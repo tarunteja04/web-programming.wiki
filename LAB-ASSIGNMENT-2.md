@@ -10,7 +10,7 @@
 ### ng-show is used for show and hide particular dive depends on condition. this is working a one-way binding element in angular
 ### ng-click: is worked like onclick function when we click on that function it will trigger
 ## wrote the code for tic tac toe and the output is here
-[a](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%202/documentaion/tic%20tac%20toe.JPG)
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%202/documentaion/tic%20tac%20toe.JPG)
 ### if I click the new game button it will trigger reset function. to reset the game 
 ng-bind is used to display the data from controller it is worked ass one-way binding element in angular
  app.js:
