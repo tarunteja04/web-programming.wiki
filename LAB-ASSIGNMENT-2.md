@@ -1,14 +1,14 @@
 # TASK 1
 # DEVELOPED A TIC-TAC-TOE GAME WITH ANGULAR JS
-## Angular js is a client-side javascript framework. This is a user-friendly framework.
-## Angular js having such a unique feature like Two-way binding.
-### Two-way binding means if change HTML it will reflect in the controller if change in controller it will reflect in html.
+##Angular js is a client-side javascript framework. This is a user-friendly framework.
+##Angular js having such a unique feature like Two-way binding.
+##Two-way binding means if there is the change in HTML it will reflect in the controller if there is the change in the controller it will reflect in HTML.
 
-In this program, we are using some angular directives like.
-Ng-app:to start any angular js code we need ng-app. This is the starting point of angular in html.
-ng-controller is where we will write all the function here.
-ng-show is used for show and hide particular dive depends on condition. this is working a one-way binding element in angular
-ng-click: is worked like onclick function when we click on that function it will trigger
+## In this program, we are using some angular directives like.
+### Ng-app: to start any angular js code we need ng-app. This is the starting point of angular in html.
+### ng-controller is where we will write all the function here.
+### ng-show is used for show and hide particular dive depends on condition. this is working a one-way binding element in angular
+### ng-click: is worked like onclick function when we click on that function it will trigger
 if i click new game button it will trigger reset function. to reset the game 
 ng-bind is used to display the data from controller it is worked ass one-way binding element in angular
  app.js:
