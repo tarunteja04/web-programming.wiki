@@ -7,3 +7,5 @@
 ### we have given our own username and password and by Using the if condition we have checked the username and the password
 ### If the validation flag is true or if the given username and password is correct it will redirect to the new welcome page
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20code.JPG)
+## This is the virtual output for the login screen
+
