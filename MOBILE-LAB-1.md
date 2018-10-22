@@ -14,6 +14,7 @@
 ## 5.)This is the welcome page or the homepage we have developed
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/palette.JPG)
 ### This is the code for the homepage
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/home%20to%20main%20pae%20code.JPG)
 
 
 
