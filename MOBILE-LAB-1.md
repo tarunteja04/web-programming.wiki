@@ -1,13 +1,14 @@
 # CREATED THE FIRST ANDROID APPLICATION
-## Developed the login screen in the android studio
+## 1.Developed the login screen in the android studio
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20screen.JPG)
-## This is the code for the login screen 
+## 2.This is the code for the login screen 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/code.JPG)
-### By using the validate function we have controlled the login username and the password
+### 3.By using the validate function we have controlled the login username and the password
 ### we have given our own username and password and by Using the if condition we have checked the username and the password
 ### If the validation flag is true or if the given username and password is correct it will redirect to the new welcome page
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20code.JPG)
 ## We have created the new virtual device to see the output and this is the virtual sign-in output 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signin.JPG)
+
 
 
