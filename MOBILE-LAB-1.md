@@ -1,6 +1,8 @@
 # CREATED THE FIRST ANDROID APPLICATION
 ## 1.)Developed the login screen in the android studio
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20screen.JPG)
+### Here we have used the different buttons and the texts to develop the application in the android studio
+ 
 ## 2.)This is the code for the login screen 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/code.JPG)
 ### 3.)By using the validate function we have controlled the login username and the password
