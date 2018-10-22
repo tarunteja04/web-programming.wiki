@@ -16,7 +16,10 @@
 ### This is the code for the homepage
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/home%20to%20main%20pae%20code.JPG)
 ## This is the virtual device signout output
-![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signout%20output.JPG) 
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signout%20output.JPG)
+By clicking the signout button it will again redirect to the main activity page
+## 6.)If we give the wrong output it will display a wrong credentials message to the user
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/wrong%20credentials%20output.JPG)
 
 
 
