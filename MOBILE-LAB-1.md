@@ -11,7 +11,9 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20code.JPG)
 ## 4.)We have created the new virtual device to see the output and this is the virtual sign-in output 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signin.JPG)
-## This is the welcome page or the homepage we have developed
+## 5.)This is the welcome page or the homepage we have developed
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/palette.JPG)
+### This is the code for the homepage
 
 
 
