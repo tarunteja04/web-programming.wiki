@@ -12,7 +12,7 @@
 ## 4.)We have created the new virtual device to see the output and this is the virtual sign-in output 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signin.JPG)
 ## 5.)This is the welcome page or the homepage we have developed
-![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/palette.JPG)
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/logout%20screen.JPG)
 ### This is the code for the homepage
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/home%20to%20main%20pae%20code.JPG)
 
