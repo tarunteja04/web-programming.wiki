@@ -15,6 +15,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/logout%20screen.JPG)
 ### This is the code for the homepage
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/home%20to%20main%20pae%20code.JPG)
+## This is the virtual device signout output
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signout%20output.JPG) 
 
 
 
