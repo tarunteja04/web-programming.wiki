@@ -18,8 +18,11 @@
 ## This is the virtual device signout output
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signout%20output.JPG)
 By clicking the signout button it will again redirect to the main activity page
-## 6.)If we give the wrong output it will display a wrong credentials message to the user
+## 6.)If the validation flag is false or if we give the wrong credentials it will display a wrong credentials message to the user. For this, we have used the "toast".thecode for the error message or the else is here
+### This is the  virtual device output for the wrong credentials 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/wrong%20credentials%20output.JPG)
+
+
 
 
 
