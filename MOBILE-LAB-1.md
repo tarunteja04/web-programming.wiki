@@ -2,7 +2,7 @@
 ## 1.)Developed the login screen in the android studio
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20screen.JPG)
 ### Here we have used the different buttons and the texts to develop the application in the android studio
- 
+![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/palette.JPG)
 ## 2.)This is the code for the login screen 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/code.JPG)
 ### 3.)By using the validate function we have controlled the login username and the password
@@ -11,7 +11,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/login%20code.JPG)
 ## 4.)We have created the new virtual device to see the output and this is the virtual sign-in output 
 ![](https://github.com/tarunteja04/web-programming/blob/master/Mobile_Lesson1/documentation/virtual%20signin.JPG)
-## 
+## This is the welcome page or the homepage we have developed
+
 
 
 
