@@ -12,5 +12,7 @@
 ## By clicking the summary button it will redirect to the summary page and the code and the output summary page is given below
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/ordersummary%20code.JPG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/ordersummary.JPG)
+## after clicking the order it will use our internal Gmail application for sending the Gmail 
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/emulator%203.JPG)
 
 
