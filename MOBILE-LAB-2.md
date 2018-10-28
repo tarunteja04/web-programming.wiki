@@ -9,5 +9,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/orderpizza.JPG)
 ## we can give our name and order in the pizza application and in the code, we have written different methods for calculating the prices
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/order%20pizza.JPG)
+## By clicking the summary button it will redirect to the summary page and the code and the output summary page is given below
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/ordersummary%20code.JPG)
+
 
 
