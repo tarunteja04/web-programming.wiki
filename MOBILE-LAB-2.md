@@ -14,5 +14,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/ordersummary.JPG)
 ## after clicking the order it will use our internal Gmail application for sending the Gmail 
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/emulator%203.JPG)
-
+## this is the Gmail output
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/gmail%20coutput.JPG)
 
