@@ -7,5 +7,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/activity%20cofee.JPG)
 ## Designed the application in the android studio for making the pizza
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/orderpizza.JPG)
+## we can give our name and order in the pizza application and in the code, we have written different methods for calculating the prices
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20assignment%20%202/documentation/order%20pizza.JPG)
 
 
