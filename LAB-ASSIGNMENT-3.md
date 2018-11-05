@@ -1,4 +1,4 @@
-![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/codebird%20api.JPG)# TASK 1
+# TASK 1
 # Twitter friends visualization by using the twitter api and Visualize them through D3.JS
 ## Retrieved the twitter friends list in our app by using the twitter api and the consumer keys
 ## Generated the keys by going into the twitter developers account and these are the keys
@@ -9,5 +9,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/generating%20trees.JPG)
 ## Here we used the twitter api and this is the code for the twitter api
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/codebird%20api.JPG)
-
+## This is the output of my application and here i retreived my twitter friends list and visualize the list
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/output.JPG)
+# TASK 2
+# Created the mobile application in the android studio which has the features like login,sign up and social login and also has the welcome message after log in into the application 
 
