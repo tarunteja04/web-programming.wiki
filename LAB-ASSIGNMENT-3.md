@@ -14,5 +14,7 @@
 # TASK 2
 # Created the mobile application in the android studio which has the features like login, sign up and social login and also has the welcome message after login into the application
 ## Developed the virtual login page in the android studio by using the buttons and the different text views that are available in the android studio and this is the virtual login page
-![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20main.PNG)  
-
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20main.PNG)
+## This is our main login page and this is the virtual emulator output
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/main%20page.PNG)  
+## Here i had given the in-built credentials and giving the right credentials it will go to the   
