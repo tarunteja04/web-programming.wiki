@@ -25,3 +25,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login%20code.PNG)
 ## Here we included the social login like Gmail and Facebook and the code for the Gmail sign is here
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/GOOGLE%20sign%20in%20.PNG)
+## This is the code for the facebook sign in
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/facebook%20codePNG.PNG)
+## After pressing the facebook it will redirect to the facebook homepage and the emulator output of the facebook page is here
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/facebook%20codePNG.PNG)
