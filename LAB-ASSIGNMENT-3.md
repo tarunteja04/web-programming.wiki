@@ -23,3 +23,5 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login.PNG)
 ## After pressing the logout button it will again redirect to the main activity page and this is the code for the redirect
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login%20code.PNG)
+## Here we included the social login like Gmail and Facebook and the code for the Gmail sign is here
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/GOOGLE%20sign%20in%20.PNG)
