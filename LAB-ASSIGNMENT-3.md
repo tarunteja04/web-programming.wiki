@@ -17,5 +17,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20main.PNG)
 ## This is our main login page and this is the virtual emulator output
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/main%20page.PNG)  
-## Here i had given the in-built credentials and giving the right credentials it will go to the login page
+## Here I had given the in-built credentials and after giving the right credentials it will go to the login page which we had already developed virtually 
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20login.PNG)  
+## This is the output in the emulator
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login.PNG)
