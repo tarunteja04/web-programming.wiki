@@ -5,4 +5,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/keys.JPG) 
 ## This is the code for the twitter friends list
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/friends%20list.JPG)
+## this is for generating the tree
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/generating%20trees.JPG)
+## here we used the twitter api and this is the code for the twitter api
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/generating%20trees.JPG)
 
