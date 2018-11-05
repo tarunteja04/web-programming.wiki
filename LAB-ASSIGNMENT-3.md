@@ -15,11 +15,11 @@
 # Created the mobile application in the android studio which has the features like login, sign up and social login and also has the welcome message after login into the application
 ## Developed the virtual login page in the android studio by using the buttons and the different text views that are available in the android studio and this is the virtual login page
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20main.PNG)
-## This is our main login page and this is the virtual emulator output
+## This is our main login page and this is the virtual emulator output in which we have the social login also
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/main%20page.PNG)  
 ## Here I had given the in-built credentials and after giving the right credentials it will go to the login page which we had already developed virtually 
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20login.PNG)  
-## This is the output in the emulator
+## This is the output in the emulator after logging in
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login.PNG)
 ## After pressing the logout button it will again redirect to the main activity page and this is the code for the redirect
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/login%20code.PNG)
