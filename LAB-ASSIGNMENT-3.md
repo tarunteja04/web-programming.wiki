@@ -9,8 +9,10 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/generating%20trees.JPG)
 ## Here we used the twitter api and this is the code for the twitter api
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/codebird%20api.JPG)
-## This is the output of my application and here i retreived my twitter friends list and visualize the list
+## This is the output of my application and here I retrieved my twitter friends list and visualize the list
 ![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/Twitter%20Followers/documentation/output.JPG)
 # TASK 2
-# Created the mobile application in the android studio which has the features like login,sign up and social login and also has the welcome message after log in into the application 
+# Created the mobile application in the android studio which has the features like login, sign up and social login and also has the welcome message after login into the application
+## Developed the virtual login page in the android studio by using the buttons and the different text views that are available in the android studio and this is the virtual login page
+![](https://github.com/tarunteja04/web-programming/blob/master/lab%20assignment%203/login%20app/documentation/virtual%20main.PNG)  
 
