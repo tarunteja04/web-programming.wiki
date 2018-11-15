@@ -11,6 +11,9 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_2.PNG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_3.PNG)
 # This is the code for audio microphone
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/audio%20record%20.png)
+
+
 
 
 
