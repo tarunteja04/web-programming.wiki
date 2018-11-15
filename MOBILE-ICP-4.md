@@ -12,6 +12,8 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_3.PNG)
 # This is the code for audio microphone
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/audio%20record%20.png)
+# storage
+# here we are modifying the storage activity class to store and display the stored text
 
 
 
