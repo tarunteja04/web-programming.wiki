@@ -1,4 +1,2 @@
-# EARTHQUAKE INFO APP
-# HERE WE CREATED FOUR ACTIVITIES
-## CAMERA
-## LOCATION
+# Here we are modifying the current location by using the location service and geocoder classes
+
