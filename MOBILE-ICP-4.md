@@ -9,6 +9,9 @@
 # Here we are modifying the audio activity class to record the audio
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_1.PNG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_2.PNG)
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_3.PNG)
+# This is the code for audio microphone
+
 
 
 
