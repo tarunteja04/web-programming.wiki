@@ -1,5 +1,12 @@
 # GOOGLE MAPS
 # Here we are modifying the current location by using the location service and geocoder classes
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/Main.PNG)
+# CAMERA
+# Here we are modifying the camera activity class to capture the image
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/Camera.PNG)
+# AUDIO
+# Here we are modifying the audio activity class to record the audio
+
+
+
 
