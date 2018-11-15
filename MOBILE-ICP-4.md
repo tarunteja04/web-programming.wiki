@@ -7,6 +7,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/Camera.PNG)
 # AUDIO
 # Here we are modifying the audio activity class to record the audio
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/record_1.PNG)
 
 
 
