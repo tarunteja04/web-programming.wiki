@@ -15,6 +15,7 @@
 # storage
 # here we are modifying the storage activity class to store and display the stored text
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/save04.png)
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/save4.png)
 
 
 
