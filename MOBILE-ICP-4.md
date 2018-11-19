@@ -1,5 +1,9 @@
-# Developing an Android Application by connecting to the different components of system and sensors
-# GOOGLE MAPS
+# Developing an Android Application by connecting to the different components of system and sensors.
+# 1.Location
+# 2.Take a photo
+# 3.Audio
+# 4.Storage
+# GOOGLE MAPS Location
 # Here we are modifying the current location by using the location service and geocoder classes
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/Main.PNG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/location1.PNG)
