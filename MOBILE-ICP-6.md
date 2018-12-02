@@ -5,5 +5,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%206/documentation/tts.JPG)
 ##  3.)Here we have added the different questions by using the if else conditions
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%206/documentation/if%20conditions.JPG)
-## 4.)
+## 4.)Here we have also the added the date and this is the code
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%206/documentation/date.JPG) 
   
