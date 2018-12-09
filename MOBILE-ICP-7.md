@@ -13,6 +13,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/calendar.JPG)
 ##  6.)Here we can also add an event
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/create%20event.JPG)
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/event%202.JPG)
 
  
 
