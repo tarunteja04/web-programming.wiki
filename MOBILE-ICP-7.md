@@ -9,4 +9,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/signed%20apk%20generation.JPG)
 ##  4.) This is the homepage for my application and also a button for the calendar intent
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/homepage.JPG)
+##  5.) After clicking the calendar button it will redirect to the calendar activity page
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/calendar.JPG)
 
