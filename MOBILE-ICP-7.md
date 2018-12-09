@@ -11,4 +11,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/homepage.JPG)
 ##  5.) After clicking the calendar button it will redirect to the calendar activity page
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/calendar.JPG)
+##  6.)Here we can also add an event
+ 
 
