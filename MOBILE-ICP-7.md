@@ -7,4 +7,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/xml%20page.JPG)
 ##  3.) Generated the signed apk
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/signed%20apk%20generation.JPG)
+##  4.) This is the homepage for my application and also a button for the calendar intent
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%207/documentation/homepage.JPG)
 
