@@ -4,4 +4,5 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/main%20activity%20page.JPG)
 ## 2.)These are the XML pages that I have created
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/home%20xml%20page.JPG)
+
   
