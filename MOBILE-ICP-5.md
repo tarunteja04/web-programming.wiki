@@ -29,6 +29,7 @@
 ## 3.)These are the XML pages I have developed
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/FIREBASE/homepage%20xml.JPG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/FIREBASE/login%20xml.JPG)
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/FIREBASE/forgot%20password%20xml.JPG)
 
 
 
