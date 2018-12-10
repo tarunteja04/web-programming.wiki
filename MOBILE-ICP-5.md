@@ -14,4 +14,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/main%20page.JPG)
 ## After clicking the employer activity it will redirect to the employer page where we can save the employer details
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employeractivity.JPG)
+## Here I have saved the company name with XYZ
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/search%20company%20name.JPG)
   
