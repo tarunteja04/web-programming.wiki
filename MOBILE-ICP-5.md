@@ -5,6 +5,7 @@
 ## 2.)This is the code for adding the employer details
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employer%20code.JPG)
 ## This is the code adding the employee details 
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employee%20code.JPG)
 ## 3.)These are the XML pages that I have created
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/home%20xml%20page.JPG)
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employer%20xml.JPG)
