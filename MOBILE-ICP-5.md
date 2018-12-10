@@ -18,4 +18,7 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/search%20company%20name.JPG)
 ## After clicking the employee activity it will redirect to the employee page and we can save the details of the employee
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/save%20employee%20details.JPG)
+## 5.)After saving the details we can perform different functions like the update and the delete functions
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/update%20function.JPG)
+
   
