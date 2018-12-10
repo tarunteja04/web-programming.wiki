@@ -24,6 +24,9 @@
 # FIREBASE APPLICATION
 ## 1.)This is the homepage for fire application
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/FIREBASE/homepage.JPG)
+## 2.)This is the code for the signup page
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/FIREBASE/signup%20page.JPG)
+
 
 
 
