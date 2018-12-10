@@ -12,4 +12,6 @@
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employee%20xml.JPG)
 ## 4.)This is the main page for my application
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/main%20page.JPG)
+## After clicking the employer activity it will redirect to the employer page where we can save the employer details
+![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%205/Documentation/sql%20lite/employeractivity.JPG)
   
